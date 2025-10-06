@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Workshop Digital 101</title>
+</head>
+<body>
+    <header>
+        <h1>Workshop Digital Marketing 101</h1>
+        <p>Tigkatkan Bisnis Anda di Era Digital | 25 November 2025</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#info">Informasi</a></li>
+            <li><a href="#agenda">Agenda</a></li>
+            <li><a href="#daftar">Daftar Sekarang</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="info">
+            <h2>Tentang Workshop</h2>
+            <p>Workshop Digital Marketing 101 ini berdiri pada tanggal 25 November 2025.</p>
+            <p>Workshop ini dirancang untuk memperkenalkan peserta pada dasar-dasar pengembangan web modern menggunakan HTML5 dan CSS3. Dalam sesi ini, kita akan fokus pada struktur semantik dokumen HTML yang penting untuk SEO dan aksesibilitas.</p>
+            <p>Anda akan belajar tentang tata letak, memahami tag, dan menulis kode yang benar jika mengikuti workshop ini.</p>
+        </section>
+        
+        <section id="agenda">
+            <h2>Agenda Acara</h2>
+            <ol>
+               <li>09:00 - 10:00: Sesi 1 - Pengenalan SEO</li> 
+               <li>10:00 - 11:00: Sesi 2 - Pemasaran Media Sosial</li>
+               <li>11:00 - 12:00: Sesi 3 - Iklan Berbayar (SEM)</li>
+            </ol>
+        </section>
+
+        <section id="daftar">
+            <h2>Formulir Pendaftaran</h2>
+            <form action="/submit-pendaftaran" method="POST"> 
+            
+            <div>
+                <label for="nama_lengkap">Nama Lengkap:</label><br>
+                <input type="text" id="nama_lengkap" name="nama_lengkap" required>
+            </div>
+            <br>
+            
+            <div>
+                <label for="email">Alamat Email:</label><br>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <br>
+            
+            <div>
+                <label for="telepon">Nomor Telepon:</label><br>
+                <input type="tel" id="telepon" name="telepon" required>
+            </div>
+            <br>
+
+            <div>
+                <p>Pilihan Paket:</p>
+                
+                <input type="radio" id="reguler" name="pilihan_paket" value="Reguler" required>
+                <label for="reguler">Reguler</label> 
+                
+                <input type="radio" id="vip" name="pilihan_paket" value="VIP">
+                <label for="vip">VIP</label>
+            </div>
+            <br>
+            
+            <div>
+                <label for="alasan">Alasan Mengikuti:</label><br>
+                <textarea id="alasan" name="alasan_ikut" rows="5" cols="40" required></textarea>
+            </div>
+            <br>
+            
+            <button type="submit">Daftar Sekarang</button>
+            
+        </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Event Organizer Kita. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+</body>
+</html>
